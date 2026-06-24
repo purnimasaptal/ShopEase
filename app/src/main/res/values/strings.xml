@@ -1,0 +1,31 @@
+<resources>
+
+    <string name="app_name">ShopEase</string>
+
+    <string name="hello">Hello 👋</string>
+
+    <string name="welcome">Welcome to ShopEase</string>
+
+    <string name="search_products">Search products...</string>
+
+    <string name="mega_sale">🔥 Mega Sale</string>
+
+    <string name="sale_offer">Up To 70% OFF</string>
+
+    <string name="shop_now">Shop Now</string>
+
+    <string name="categories">Categories</string>
+
+    <string name="electronics">📱 Electronics</string>
+
+    <string name="shoes">👟 Shoes</string>
+
+    <string name="watches">⌚ Watches</string>
+
+    <string name="beauty">💄 Beauty</string>
+
+    <string name="featured_products">Featured Products</string>
+
+    <string name="cart">Cart</string>
+
+</resources>
